@@ -1,0 +1,2 @@
+- [Class diagram, archetecture](https://miro.com/welcomeonboard/XJwycfOWjnzfcKQitglI6XrrOVzWy6nY1bwD8knBCxQ1S9dPbOg7hveoLVRgkItq)
+- [Wireframe, Mock-up](https://www.figma.com/file/RRxu5H7iljcpoBrt7D2HM2/Queen-s-cup?node-id=0%3A1)
