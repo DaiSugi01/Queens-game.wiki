@@ -1,8 +1,10 @@
 
-- [Using Enum in Core data](https://www.advancedswift.com/save-swift-enum-in-core-data/)
+## Build settings
+- [Build settings](https://qiita.com/t_osawa_009/items/6080037f20acdec1b239)
 
-## Realm
-- [Swift + realm](https://github.com/TakayasuNasu/FamousSpotTour/blob/faaac144352555043c1f00aed179ee0d42a2d19d/FamousSpotTour/EntityWithRealmObject/RealmUsable.swift)
+## Persistance data
+- [Swift + realm config](https://github.com/TakayasuNasu/FamousSpotTour/blob/faaac144352555043c1f00aed179ee0d42a2d19d/FamousSpotTour/EntityWithRealmObject/RealmUsable.swift)
+- [Using Enum in Core data](https://www.advancedswift.com/save-swift-enum-in-core-data/)
 
 ## UI
 - [shadow + path](https://www.hackingwithswift.com/articles/155/advanced-uiview-shadow-effects-using-shadowpath)
